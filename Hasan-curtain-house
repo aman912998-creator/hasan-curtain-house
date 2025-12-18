@@ -1,0 +1,132 @@
+‎<!DOCTYPE html>
+‎<html lang="ur">
+‎<head>
+‎    <meta charset="UTF-8">
+‎    <title>حسن کرٹن ھاؤس</title>
+‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎    <style>
+‎        body {
+‎            font-family: Arial, sans-serif;
+‎            margin: 0;
+‎            background: #f7f7f7;
+‎            direction: rtl;
+‎        }
+‎        header {
+‎            background: #4a2c2a;
+‎            color: #fff;
+‎            padding: 20px;
+‎            text-align: center;
+‎        }
+‎        nav {
+‎            background: #6b3f3c;
+‎            padding: 10px;
+‎            text-align: center;
+‎        }
+‎        nav a {
+‎            color: #fff;
+‎            margin: 0 10px;
+‎            text-decoration: none;
+‎            font-weight: bold;
+‎        }
+‎        .container {
+‎            padding: 20px;
+‎        }
+‎        .gallery {
+‎            display: grid;
+‎            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+‎            gap: 15px;
+‎        }
+‎        .gallery img {
+‎            width: 100%;
+‎            border-radius: 8px;
+‎        }
+‎        footer {
+‎            background: #4a2c2a;
+‎            color: #fff;
+‎            text-align: center;
+‎            padding: 15px;
+‎            margin-top: 30px;
+‎        }
+‎        .card {
+‎            background: #fff;
+‎            padding: 15px;
+‎            border-radius: 8px;
+‎            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+‎        }
+‎    </style>
+‎</head>
+‎<body>
+‎
+‎<header>
+‎    <h1>حسن کرٹن ھاؤس</h1>
+‎    <p>خوبصورت پردے، جدید اور کلاسک ڈیزائن</p>
+‎</header>
+‎
+‎<nav>
+‎    <a href="#home">ہوم</a>
+‎    <a href="#designs">ڈیزائن</a>
+‎    <a href="#about">ہمارے بارے میں</a>
+‎    <a href="#contact">رابطہ</a>
+‎</nav>
+‎
+‎<div class="container" id="home">
+‎    <div class="card">
+‎        <h2>خوش آمدید</h2>
+‎        <p>حسن کرٹن ھاؤس میں ہم ہر قسم کے پردے فراہم کرتے ہیں، جیسے ڈرائنگ روم، بیڈروم، آفس اور ہوٹل کے پردے۔</p>
+‎    </div>
+‎</div>
+‎
+‎<div class="container" id="designs">
+‎    <h2>پردوں کے ڈیزائن</h2>
+‎    <div class="gallery">
+‎    <div class="card">
+‎        <img src="https://via.placeholder.com/400x300?text=Curtain+Design+1" alt="پردہ ڈیزائن 1">
+‎        <a href="https://wa.me/923489604363?text=%D9%85%DB%8C%DA%BA%20%D8%A7%D8%B3%20%DA%88%DB%8C%D8%B2%D8%A7%D8%A6%D9%86%201%20%DA%A9%D8%A7%20%D8%A2%D8%B1%DA%88%D8%B1%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA" target="_blank" style="display:block; margin-top:10px; background:#25D366; color:#fff; padding:8px; text-align:center; border-radius:6px; text-decoration:none;">واٹس ایپ پر آرڈر کریں</a>
+‎    </div>
+‎
+‎    <div class="card">
+‎        <img src="https://via.placeholder.com/400x300?text=Curtain+Design+2" alt="پردہ ڈیزائن 2">
+‎        <a href="https://wa.me/923489604363?text=%D9%85%DB%8C%DA%BA%20%D8%A7%D8%B3%20%DA%88%DB%8C%D8%B2%D8%A7%D8%A6%D9%86%202%20%DA%A9%D8%A7%20%D8%A2%D8%B1%DA%88%D8%B1%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA" target="_blank" style="display:block; margin-top:10px; background:#25D366; color:#fff; padding:8px; text-align:center; border-radius:6px; text-decoration:none;">واٹس ایپ پر آرڈر کریں</a>
+‎    </div>
+‎
+‎    <div class="card">
+‎        <img src="https://via.placeholder.com/400x300?text=Curtain+Design+3" alt="پردہ ڈیزائن 3">
+‎        <a href="https://wa.me/923489604363?text=%D9%85%DB%8C%DA%BA%20%D8%A7%D8%B3%20%DA%88%DB%8C%D8%B2%D8%A7%D8%A6%D9%86%203%20%DA%A9%D8%A7%20%D8%A2%D8%B1%DA%88%D8%B1%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA" target="_blank" style="display:block; margin-top:10px; background:#25D366; color:#fff; padding:8px; text-align:center; border-radius:6px; text-decoration:none;">واٹس ایپ پر آرڈر کریں</a>
+‎    </div>
+‎
+‎    <div class="card">
+‎        <img src="https://via.placeholder.com/400x300?text=Curtain+Design+4" alt="پردہ ڈیزائن 4">
+‎        <a href="https://wa.me/923489604363?text=%D9%85%DB%8C%DA%BA%20%D8%A7%D8%B3%20%DA%88%DB%8C%D8%B2%D8%A7%D8%A6%D9%86%204%20%DA%A9%D8%A7%20%D8%A2%D8%B1%DA%88%D8%B1%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA" target="_blank" style="display:block; margin-top:10px; background:#25D366; color:#fff; padding:8px; text-align:center; border-radius:6px; text-decoration:none;">واٹس ایپ پر آرڈر کریں</a>
+‎    </div>
+‎</div>
+‎</div>
+‎
+‎<div class="container" id="about">
+‎    <div class="card">
+‎        <h2>ہمارے بارے میں</h2>
+‎        <p>حسن کرٹن ھاؤس ایک معیاری نام ہے جو خوبصورتی، معیار اور مناسب قیمت کی ضمانت دیتا ہے۔</p>
+‎    </div>
+‎</div>
+‎
+‎<div class="container" id="contact">
+‎    <div class="card">
+‎        <h2>رابطہ کریں</h2>
+‎        <p>فون: 0300-0000000</p>
+‎        <p>واٹس ایپ: 0300-0000000</p>
+‎        <p>پتہ: اپنی دکان کا پتہ یہاں لکھیں</p>
+‎    </div>
+‎</div>
+‎
+‎<footer>
+‎    <p>© 2025 حسن کرٹن ھاؤس | تمام حقوق محفوظ ہیں</p>
+‎</footer>
+‎
+‎<!-- WhatsApp Floating Button -->
+‎<a href="https://wa.me/923489604363?text=%D9%85%DB%8C%DA%BA%20%D9%BE%D8%B1%D8%AF%DB%92%20%D8%A2%D8%B1%DA%88%D8%B1%20%DA%A9%D8%B1%D9%86%D8%A7%20%DA%86%D8%A7%DB%81%D8%AA%D8%A7%20%DB%81%D9%88%DA%BA" target="_blank" style="position:fixed; bottom:20px; left:20px; background:#25D366; color:#fff; padding:12px 18px; border-radius:30px; text-decoration:none; font-weight:bold; box-shadow:0 2px 5px rgba(0,0,0,0.3); z-index:1000;">
+‎    واٹس ایپ پر آرڈر کریں
+‎</a>
+‎
+‎
+‎</body>
+‎</html>
+‎
